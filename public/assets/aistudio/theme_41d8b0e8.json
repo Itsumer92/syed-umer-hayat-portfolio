@@ -1,0 +1,62 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.5/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1440px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "ink", "color": "#0A0B0E", "name": "Ink" },
+        { "slug": "charcoal", "color": "#111318", "name": "Charcoal" },
+        { "slug": "graphite", "color": "#1A1D24", "name": "Graphite" },
+        { "slug": "silver", "color": "#8A8F9A", "name": "Silver" },
+        { "slug": "bone", "color": "#E8EAF0", "name": "Bone" },
+        { "slug": "white", "color": "#FFFFFF", "name": "White" },
+        { "slug": "accent", "color": "#6B8CFF", "name": "Soft Blue" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Inter\", system-ui, -apple-system, sans-serif",
+          "slug": "body",
+          "name": "Inter"
+        },
+        {
+          "fontFamily": "\"Space Grotesk\", Inter, sans-serif",
+          "slug": "display",
+          "name": "Space Grotesk"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "sm", "size": "0.875rem", "name": "Small" },
+        { "slug": "base", "size": "1rem", "name": "Base" },
+        { "slug": "lg", "size": "1.75rem", "name": "Large" },
+        { "slug": "xl", "size": "2.5rem", "name": "XL" },
+        { "slug": "hero", "size": "clamp(3rem, 8vw, 7.5rem)", "name": "Hero" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--ink)",
+      "text": "var(--wp--preset--color--bone)"
+    },
+    "elements": {
+      "h1": {
+        "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "500", "letterSpacing": "-0.02em" },
+        "color": { "text": "var(--wp--preset--color--white)" }
+      },
+      "h2": {
+        "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "500", "letterSpacing": "-0.015em" },
+        "color": { "text": "var(--wp--preset--color--white)" }
+      }
+    }
+  }
+}

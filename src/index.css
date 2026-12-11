@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #11071F;
+  --color-plum: #1A0B2E;
+  --color-indigo-card: #251043;
+  --color-violet-edge: #693B93;
+  --color-violet-glow: #763CAC;
+  --color-lavender: #A362FF;
+  --color-mist: #D9D2E9;
+  --color-muted: #A89EC2;
+  --color-pure: #FFFFFF;
+
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #11071F;
+    color: #E6E0F3;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #11071F;
+    color: #E6E0F3;
+    letter-spacing: 0.01em;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: #FFFFFF;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #A362FF;
+    outline-offset: 2px;
+  }
+}
+
+.violet-aura {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(118, 60, 172, 0.56) 0%,
+    rgba(79, 34, 141, 0.28) 46%,
+    rgba(50, 15, 133, 0) 100%
+  );
+  pointer-events: none;
+}
+
+.violet-aura-soft {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(118, 60, 172, 0.44) 0%,
+    rgba(79, 34, 141, 0.2) 50%,
+    rgba(17, 7, 31, 0) 100%
+  );
+  pointer-events: none;
+}
+
+.experience-card-surface {
+  background: linear-gradient(
+    110deg,
+    #130428 7%,
+    #251043 36%,
+    #38126D 59%,
+    #261045 84%,
+    #190634 100%
+  );
+}
+
+.project-glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(105, 59, 147, 0.34) 0%,
+    rgba(43, 21, 78, 0.72) 55%,
+    rgba(28, 13, 54, 0.86) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@keyframes caret-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.hero-caret {
+  animation: caret-blink 1.15s steps(1, end) infinite;
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.orbit-float {
+  animation: gentle-float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-caret,
+  .orbit-float {
+    animation: none;
+  }
+}
